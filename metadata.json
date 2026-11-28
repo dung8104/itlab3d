@@ -1,0 +1,6 @@
+{
+  "name": "Device Lab: Free 3D PC Building Simulator",
+  "description": "Learn to build a desktop PC in a free 3D PC assembly simulator. Install the CPU, RAM, PSU, drives and cables, and see why each mistake matters. Runs in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
